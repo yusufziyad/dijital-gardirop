@@ -1,0 +1,8 @@
+.git
+notebooks
+sonuclar
+veri
+testler
+store
+.venv
+**/__pycache__

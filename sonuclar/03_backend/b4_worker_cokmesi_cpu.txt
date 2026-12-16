@@ -1,0 +1,21 @@
+B4 - Worker çökmesi testi (CPU, 1 Aralık 2026, Google Colab)
+Düzen: 2 worker (w1, w2), 12 fotoğraf; 3 fotoğraf tamamlandıktan sonra w1 SIGKILL ile kapatıldı.
+
+Notebook çıktısı:
+w1 öldürüldü. Elindeki fotoğraf: [5]
+fotoğraf 5: w1 öldükten 20.8 sn sonra bitti
+biten: 12/12 | kayıp: 0 | görünüm sayısı: 21 (beklenen 21)
+
+w2 günlüğü:
+w2 hazır (auto)
+w2: fotoğraf 1 bitti
+w2: fotoğraf 4 bitti
+w2: fotoğraf 6 bitti
+w2: fotoğraf 7 bitti
+w2: w1 panosundaki iş kuyruğa geri kondu
+w2: fotoğraf 5 bitti
+w2: fotoğraf 8 bitti
+w2: fotoğraf 9 bitti
+w2: fotoğraf 10 bitti
+w2: fotoğraf 11 bitti
+w2: fotoğraf 12 bitti

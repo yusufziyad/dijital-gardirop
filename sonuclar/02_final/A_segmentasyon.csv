@@ -1,0 +1,4 @@
+,kesinlik,duyarlilik,ust_bulma,alt_bulma,katman_ayirma,fazla_parca,elbise_yanlis,ms_foto
+segformer,0.975,0.782,1.0,1.0,0.0,3.0,1.0,83.737
+yolo_df2,0.967,0.789,1.0,1.0,0.031,4.0,0.0,24.386
+gdino_sam,0.985,0.905,0.913,0.935,0.844,2.0,0.0,865.372

@@ -1,0 +1,41 @@
+[
+  {
+    "worker": 1,
+    "foto": 12,
+    "biten": 12,
+    "kayip": 0,
+    "sure_sn": 73.5,
+    "throughput_saat": 587,
+    "latency_ort_sn": 40.4,
+    "latency_p95_sn": 70.3,
+    "yukleme_p95_ms": 13.7,
+    "okuma_p95_ms": 9.6,
+    "okuma_sayisi": 145
+  },
+  {
+    "worker": 2,
+    "foto": 12,
+    "biten": 12,
+    "kayip": 0,
+    "sure_sn": 73.8,
+    "throughput_saat": 585,
+    "latency_ort_sn": 39.2,
+    "latency_p95_sn": 72.2,
+    "yukleme_p95_ms": 17.9,
+    "okuma_p95_ms": 27.5,
+    "okuma_sayisi": 143
+  },
+  {
+    "worker": 3,
+    "foto": 12,
+    "biten": 12,
+    "kayip": 0,
+    "sure_sn": 69.9,
+    "throughput_saat": 618,
+    "latency_ort_sn": 43.8,
+    "latency_p95_sn": 69.1,
+    "yukleme_p95_ms": 19.1,
+    "okuma_p95_ms": 17.2,
+    "okuma_sayisi": 136
+  }
+]

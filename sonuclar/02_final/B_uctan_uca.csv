@@ -1,0 +1,4 @@
+,bulunan_orani,MAE_60,tam_dogru,bir_hata_icinde,tahmini_kiyafet,ARI_kesit,kesit,karisik_kesit,ms_foto_toplam
+segformer,0.85,1.417,0.4,0.683,51.0,0.438,118.0,32.0,111.994
+yolo_df2,0.867,2.633,0.367,0.6,48.0,0.363,120.0,31.0,50.106
+gdino_sam,0.9,1.7,0.367,0.667,65.0,0.341,135.0,4.0,893.916

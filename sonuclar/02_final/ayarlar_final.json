@@ -1,0 +1,18 @@
+{
+  "segmenter": "segformer",
+  "embedder": "marqo_siglip",
+  "cihaz": "auto",
+  "max_kenar": 1024,
+  "min_alan": -1.0,
+  "min_guven": -1.0,
+  "elbise_kurali": true,
+  "tek_parca": true,
+  "esik": 0.13,
+  "eslestirme_modu": "ortalama",
+  "agirlik_kullanim": 0.45,
+  "agirlik_maliyet": 0.12,
+  "agirlik_malzeme": 0.43,
+  "hedef_aylik_giyim": 2.0,
+  "giyim_basi_maliyet_ref": 200.0,
+  "tur_modeli_yolu": ""
+}

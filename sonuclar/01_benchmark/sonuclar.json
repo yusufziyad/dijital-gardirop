@@ -1,0 +1,624 @@
+{
+  "meta": {
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "foto": 69,
+    "tarih": "2026-11-30 20:38"
+  },
+  "segmentasyon": {
+    "segformer": {
+      "ms_foto_medyan": 92.32518299995718,
+      "lisans": "Ağırlıklar ticari olmayan kullanım (NVIDIA SegFormer lisansı)",
+      "V0 prototip": {
+        "kesinlik": 0.92,
+        "duyarlilik": 0.782312925170068,
+        "ust_bulma": 1.0,
+        "alt_bulma": 1.0,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 10,
+        "elbise_yanlis": 3,
+        "TP": 115,
+        "FP": 10,
+        "FN": 32
+      },
+      "V1 +alan eşiği": {
+        "kesinlik": 0.9745762711864406,
+        "duyarlilik": 0.782312925170068,
+        "ust_bulma": 1.0,
+        "alt_bulma": 1.0,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 3,
+        "elbise_yanlis": 1,
+        "TP": 115,
+        "FP": 3,
+        "FN": 32
+      },
+      "V2 +güven eşiği": {
+        "kesinlik": 0.9745762711864406,
+        "duyarlilik": 0.782312925170068,
+        "ust_bulma": 1.0,
+        "alt_bulma": 1.0,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 3,
+        "elbise_yanlis": 1,
+        "TP": 115,
+        "FP": 3,
+        "FN": 32
+      },
+      "V3 +elbise kuralı": {
+        "kesinlik": 0.9745762711864406,
+        "duyarlilik": 0.782312925170068,
+        "ust_bulma": 1.0,
+        "alt_bulma": 1.0,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 3,
+        "elbise_yanlis": 1,
+        "TP": 115,
+        "FP": 3,
+        "FN": 32
+      }
+    },
+    "yolo_df2": {
+      "ms_foto_medyan": 23.405627999977696,
+      "lisans": "Ağırlıklar Apache-2.0; ultralytics kütüphanesi AGPL-3.0",
+      "V0 prototip": {
+        "kesinlik": 0.9666666666666667,
+        "duyarlilik": 0.7891156462585034,
+        "ust_bulma": 1.0,
+        "alt_bulma": 1.0,
+        "katman_ayirma": 0.03125,
+        "fazla_parca": 4,
+        "elbise_yanlis": 0,
+        "TP": 116,
+        "FP": 4,
+        "FN": 31
+      },
+      "V1 +alan eşiği": {
+        "kesinlik": 0.9666666666666667,
+        "duyarlilik": 0.7891156462585034,
+        "ust_bulma": 1.0,
+        "alt_bulma": 1.0,
+        "katman_ayirma": 0.03125,
+        "fazla_parca": 4,
+        "elbise_yanlis": 0,
+        "TP": 116,
+        "FP": 4,
+        "FN": 31
+      },
+      "V2 +güven eşiği": {
+        "kesinlik": 0.9821428571428571,
+        "duyarlilik": 0.7482993197278912,
+        "ust_bulma": 0.9565217391304348,
+        "alt_bulma": 0.9565217391304348,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 2,
+        "elbise_yanlis": 0,
+        "TP": 110,
+        "FP": 2,
+        "FN": 37
+      },
+      "V3 +elbise kuralı": {
+        "kesinlik": 0.9821428571428571,
+        "duyarlilik": 0.7482993197278912,
+        "ust_bulma": 0.9565217391304348,
+        "alt_bulma": 0.9565217391304348,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 2,
+        "elbise_yanlis": 0,
+        "TP": 110,
+        "FP": 2,
+        "FN": 37
+      }
+    },
+    "gdino_sam": {
+      "ms_foto_medyan": 905.0221030000216,
+      "lisans": "Apache-2.0 (Grounding DINO, SAM)",
+      "V0 prototip": {
+        "kesinlik": 0.9708029197080292,
+        "duyarlilik": 0.9047619047619048,
+        "ust_bulma": 0.9130434782608695,
+        "alt_bulma": 0.9347826086956522,
+        "katman_ayirma": 0.84375,
+        "fazla_parca": 4,
+        "elbise_yanlis": 2,
+        "TP": 133,
+        "FP": 4,
+        "FN": 14
+      },
+      "V1 +alan eşiği": {
+        "kesinlik": 0.9765625,
+        "duyarlilik": 0.8503401360544217,
+        "ust_bulma": 0.8695652173913043,
+        "alt_bulma": 0.9347826086956522,
+        "katman_ayirma": 0.6875,
+        "fazla_parca": 3,
+        "elbise_yanlis": 2,
+        "TP": 125,
+        "FP": 3,
+        "FN": 22
+      },
+      "V2 +güven eşiği": {
+        "kesinlik": 1.0,
+        "duyarlilik": 0.06802721088435375,
+        "ust_bulma": 0.13043478260869565,
+        "alt_bulma": 0.021739130434782608,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 0,
+        "elbise_yanlis": 0,
+        "TP": 10,
+        "FP": 0,
+        "FN": 137
+      },
+      "V3 +elbise kuralı": {
+        "kesinlik": 1.0,
+        "duyarlilik": 0.06802721088435375,
+        "ust_bulma": 0.13043478260869565,
+        "alt_bulma": 0.021739130434782608,
+        "katman_ayirma": 0.0,
+        "fazla_parca": 0,
+        "elbise_yanlis": 0,
+        "TP": 10,
+        "FP": 0,
+        "FN": 137
+      }
+    }
+  },
+  "veri": {
+    "kesit_69": 80,
+    "kesit_belirsiz": 14,
+    "kesit_deepfashion": 1286,
+    "kiyafet_69": 34
+  },
+  "parmak_izi": {
+    "fashionclip": {
+      "boyut": 512,
+      "ms_kesit": 5.161466975000906,
+      "esik_deepfashion": {
+        "esik": 0.23,
+        "F1": 0.6712095400340715,
+        "poz_cift": 604,
+        "neg_cift": 3019
+      },
+      "recall_at_1": 0.4915254237288136,
+      "recall_sorgu": 59,
+      "tum": {
+        "ARI": 0.21265186580168635,
+        "homojenlik": 0.6962719919724718,
+        "butunluk": 0.7898349526103904,
+        "MAE": 5.264705882352941,
+        "tam_dogru": 0.3235294117647059,
+        "kiyafet": 34,
+        "bulunan_kume": 30,
+        "kesit": 80
+      },
+      "kesin": {
+        "ARI": 0.26365444257676557,
+        "homojenlik": 0.7170431013227352,
+        "butunluk": 0.8529304022958007,
+        "MAE": 5.483870967741935,
+        "tam_dogru": 0.25806451612903225,
+        "kiyafet": 31,
+        "bulunan_kume": 25,
+        "kesit": 66
+      }
+    },
+    "marqo_siglip": {
+      "boyut": 768,
+      "ms_kesit": 15.878774287500619,
+      "esik_deepfashion": {
+        "esik": 0.15,
+        "F1": 0.7231329690346083,
+        "poz_cift": 604,
+        "neg_cift": 3019
+      },
+      "recall_at_1": 0.559322033898305,
+      "recall_sorgu": 59,
+      "tum": {
+        "ARI": 0.4338261467998766,
+        "homojenlik": 0.8215462407498895,
+        "butunluk": 0.8343371505908899,
+        "MAE": 1.3235294117647058,
+        "tam_dogru": 0.4411764705882353,
+        "kiyafet": 34,
+        "bulunan_kume": 32,
+        "kesit": 80
+      },
+      "kesin": {
+        "ARI": 0.5253709841437234,
+        "homojenlik": 0.8306378958159152,
+        "butunluk": 0.8820929400062592,
+        "MAE": 1.5806451612903225,
+        "tam_dogru": 0.3225806451612903,
+        "kiyafet": 31,
+        "bulunan_kume": 26,
+        "kesit": 66
+      }
+    },
+    "dinov2": {
+      "boyut": 768,
+      "ms_kesit": 18.051813725000443,
+      "esik_deepfashion": {
+        "esik": 0.52,
+        "F1": 0.6217532467532467,
+        "poz_cift": 604,
+        "neg_cift": 3019
+      },
+      "recall_at_1": 0.2711864406779661,
+      "recall_sorgu": 59,
+      "tum": {
+        "ARI": 0.14421562370080632,
+        "homojenlik": 0.6044162670811895,
+        "butunluk": 0.7375815869149569,
+        "MAE": 5.352941176470588,
+        "tam_dogru": 0.14705882352941177,
+        "kiyafet": 34,
+        "bulunan_kume": 24,
+        "kesit": 80
+      },
+      "kesin": {
+        "ARI": 0.16730807203620346,
+        "homojenlik": 0.5852570019026828,
+        "butunluk": 0.7861860573545708,
+        "MAE": 6.032258064516129,
+        "tam_dogru": 0.12903225806451613,
+        "kiyafet": 31,
+        "bulunan_kume": 18,
+        "kesit": 66
+      }
+    },
+    "clip": {
+      "boyut": 512,
+      "ms_kesit": 7.186746125000809,
+      "esik_deepfashion": {
+        "esik": 0.09,
+        "F1": 0.5716928769657724,
+        "poz_cift": 604,
+        "neg_cift": 3019
+      },
+      "recall_at_1": 0.3728813559322034,
+      "recall_sorgu": 59,
+      "tum": {
+        "ARI": 0.17603651074040358,
+        "homojenlik": 0.8412761320661223,
+        "butunluk": 0.7452831334724653,
+        "MAE": 1.2941176470588236,
+        "tam_dogru": 0.5,
+        "kiyafet": 34,
+        "bulunan_kume": 48,
+        "kesit": 80
+      },
+      "kesin": {
+        "ARI": 0.22845691382765532,
+        "homojenlik": 0.8283628334459578,
+        "butunluk": 0.7819055163946897,
+        "MAE": 1.4838709677419355,
+        "tam_dogru": 0.45161290322580644,
+        "kiyafet": 31,
+        "bulunan_kume": 37,
+        "kesit": 66
+      }
+    }
+  },
+  "tur": {
+    "fashionclip": {
+      "probe_hiyerarsi": {
+        "dogruluk": 0.5125,
+        "makro_F1": 0.4004046052050779
+      },
+      "n": 80,
+      "zeroshot_duz": {
+        "dogruluk": 0.625,
+        "makro_F1": 0.4234653501711462
+      },
+      "zeroshot_hiyerarsi": {
+        "dogruluk": 0.6375,
+        "makro_F1": 0.467715494382161
+      }
+    },
+    "marqo_siglip": {
+      "probe_hiyerarsi": {
+        "dogruluk": 0.625,
+        "makro_F1": 0.5005643369961211
+      },
+      "n": 80,
+      "zeroshot_duz": {
+        "dogruluk": 0.7125,
+        "makro_F1": 0.5158902799411814
+      },
+      "zeroshot_hiyerarsi": {
+        "dogruluk": 0.7125,
+        "makro_F1": 0.5771714367287009
+      }
+    },
+    "dinov2": {
+      "probe_hiyerarsi": {
+        "dogruluk": 0.45,
+        "makro_F1": 0.45809896945243656
+      },
+      "n": 80
+    },
+    "clip": {
+      "probe_hiyerarsi": {
+        "dogruluk": 0.325,
+        "makro_F1": 0.2045131822909601
+      },
+      "n": 80,
+      "zeroshot_duz": {
+        "dogruluk": 0.5125,
+        "makro_F1": 0.3328878978059306
+      },
+      "zeroshot_hiyerarsi": {
+        "dogruluk": 0.5375,
+        "makro_F1": 0.36216607466607464
+      }
+    }
+  },
+  "eslestirme": {
+    "model": "marqo_siglip",
+    "esik": 0.15,
+    "yontem": {
+      "toplu-average (prototip)": {
+        "ARI": 0.4338261467998766,
+        "homojenlik": 0.8215462407498895,
+        "butunluk": 0.8343371505908899,
+        "MAE": 1.3235294117647058,
+        "tam_dogru": 0.4411764705882353,
+        "kiyafet": 34,
+        "bulunan_kume": 32,
+        "kesit": 80
+      },
+      "toplu-complete": {
+        "ARI": 0.28480163341830017,
+        "homojenlik": 0.8634656468449743,
+        "butunluk": 0.7816035398772574,
+        "MAE": 1.1176470588235294,
+        "tam_dogru": 0.47058823529411764,
+        "kiyafet": 34,
+        "bulunan_kume": 40,
+        "kesit": 80
+      },
+      "toplu-single": {
+        "ARI": 0.1309977865945838,
+        "homojenlik": 0.4710502926130613,
+        "butunluk": 0.9054473543309836,
+        "MAE": 18.38235294117647,
+        "tam_dogru": 0.20588235294117646,
+        "kiyafet": 34,
+        "bulunan_kume": 16,
+        "kesit": 80
+      },
+      "DBSCAN": {
+        "ARI": 0.1309977865945838,
+        "homojenlik": 0.4710502926130613,
+        "butunluk": 0.9054473543309836,
+        "MAE": 18.38235294117647,
+        "tam_dogru": 0.20588235294117646,
+        "kiyafet": 34,
+        "bulunan_kume": 16,
+        "kesit": 80
+      },
+      "artımlı-en yakın üye (backend)": {
+        "ARI": 0.33412712090115776,
+        "homojenlik": 0.6976965975249468,
+        "butunluk": 0.8531269447165905,
+        "MAE": 4.323529411764706,
+        "tam_dogru": 0.3235294117647059,
+        "kiyafet": 34,
+        "bulunan_kume": 24,
+        "kesit": 80
+      },
+      "artımlı-merkez (backend)": {
+        "ARI": 0.25366688440339236,
+        "homojenlik": 0.6197749084205227,
+        "butunluk": 0.8214826636674898,
+        "MAE": 6.352941176470588,
+        "tam_dogru": 0.20588235294117646,
+        "kiyafet": 34,
+        "bulunan_kume": 20,
+        "kesit": 80
+      }
+    },
+    "esik_duyarlilik": {
+      "toplu-average (prototip)": [
+        {
+          "esik": 0.04,
+          "ARI": 0.0,
+          "MAE": 1.2647058823529411
+        },
+        {
+          "esik": 0.06,
+          "ARI": 0.04201649557063381,
+          "MAE": 1.1764705882352942
+        },
+        {
+          "esik": 0.08,
+          "ARI": 0.10210916284194727,
+          "MAE": 1.088235294117647
+        },
+        {
+          "esik": 0.1,
+          "ARI": 0.16800692307064308,
+          "MAE": 1.0294117647058822
+        },
+        {
+          "esik": 0.12,
+          "ARI": 0.35730398017922516,
+          "MAE": 0.9705882352941176
+        },
+        {
+          "esik": 0.14,
+          "ARI": 0.43109962415286424,
+          "MAE": 1.1764705882352942
+        },
+        {
+          "esik": 0.16,
+          "ARI": 0.418239336276052,
+          "MAE": 1.8235294117647058
+        },
+        {
+          "esik": 0.18,
+          "ARI": 0.22007587688575686,
+          "MAE": 6.911764705882353
+        },
+        {
+          "esik": 0.2,
+          "ARI": 0.14977006325174977,
+          "MAE": 15.882352941176471
+        },
+        {
+          "esik": 0.22,
+          "ARI": 0.13399221294172545,
+          "MAE": 18.058823529411764
+        },
+        {
+          "esik": 0.24,
+          "ARI": 0.11711142155013307,
+          "MAE": 23.88235294117647
+        },
+        {
+          "esik": 0.26,
+          "ARI": 0.09889315866463927,
+          "MAE": 27.529411764705884
+        },
+        {
+          "esik": 0.28,
+          "ARI": 0.09350379984181655,
+          "MAE": 29.11764705882353
+        },
+        {
+          "esik": 0.3,
+          "ARI": 0.09350379984181655,
+          "MAE": 29.11764705882353
+        },
+        {
+          "esik": 0.32,
+          "ARI": 0.08991991025404354,
+          "MAE": 30.441176470588236
+        },
+        {
+          "esik": 0.34,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.36,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.38,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.4,
+          "ARI": 0.08485641205477266,
+          "MAE": 33.14705882352941
+        }
+      ],
+      "artımlı-en yakın üye (backend)": [
+        {
+          "esik": 0.04,
+          "ARI": 0.0,
+          "MAE": 1.2647058823529411
+        },
+        {
+          "esik": 0.06,
+          "ARI": 0.04201649557063381,
+          "MAE": 1.1764705882352942
+        },
+        {
+          "esik": 0.08,
+          "ARI": 0.13331117021276595,
+          "MAE": 1.0588235294117647
+        },
+        {
+          "esik": 0.1,
+          "ARI": 0.30586302120181663,
+          "MAE": 1.1176470588235294
+        },
+        {
+          "esik": 0.12,
+          "ARI": 0.38264566387339344,
+          "MAE": 1.3823529411764706
+        },
+        {
+          "esik": 0.14,
+          "ARI": 0.33687602099784986,
+          "MAE": 4.176470588235294
+        },
+        {
+          "esik": 0.16,
+          "ARI": 0.34229595140452035,
+          "MAE": 5.529411764705882
+        },
+        {
+          "esik": 0.18,
+          "ARI": 0.320194423873249,
+          "MAE": 6.529411764705882
+        },
+        {
+          "esik": 0.2,
+          "ARI": 0.2199568498548435,
+          "MAE": 10.764705882352942
+        },
+        {
+          "esik": 0.22,
+          "ARI": 0.1512740825655043,
+          "MAE": 17.470588235294116
+        },
+        {
+          "esik": 0.24,
+          "ARI": 0.11648329868885801,
+          "MAE": 23.205882352941178
+        },
+        {
+          "esik": 0.26,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.28,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.3,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.32,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.34,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.36,
+          "ARI": 0.08967685875779514,
+          "MAE": 31.5
+        },
+        {
+          "esik": 0.38,
+          "ARI": 0.09142128714763656,
+          "MAE": 31.91176470588235
+        },
+        {
+          "esik": 0.4,
+          "ARI": 0.086575144286513,
+          "MAE": 33.588235294117645
+        }
+      ]
+    }
+  },
+  "oneri": {
+    "segmenter": "segformer",
+    "embedder": "marqo_siglip",
+    "esik": 0.15,
+    "tur_modeli_yolu": "tur_modeli_marqo_siglip.joblib"
+  }
+}

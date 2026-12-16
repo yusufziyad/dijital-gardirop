@@ -1,0 +1,6 @@
+,esik_deepfashion,ARI_deepfashion,ARI_69,MAE_60,tam_dogru,bir_hata_icinde
+toplu-average (prototip / gece toplu),0.14,0.557,0.435,1.333,0.4,0.717
+toplu-complete,0.15,0.599,0.292,1.217,0.4,0.75
+artımlı-ortalama (yeni),0.13,0.537,0.402,1.217,0.417,0.733
+artımlı-en yakın üye (01),0.12,0.488,0.386,1.683,0.4,0.683
+artımlı-merkez,0.12,0.464,0.425,1.983,0.333,0.633

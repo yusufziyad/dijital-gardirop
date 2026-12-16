@@ -1,0 +1,12 @@
+fastapi==0.168.1
+uvicorn==0.58.0
+python-multipart==0.0.34
+psycopg[binary]==3.3.10
+pgvector==0.5.1
+redis==8.2.1
+httpx==0.29.0
+gradio==6.33.1
+pandas==3.1.2
+numpy==2.5.5
+pillow==12.3.0
+pillow-heif==1.8.1
